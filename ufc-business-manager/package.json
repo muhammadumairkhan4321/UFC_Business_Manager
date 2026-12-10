@@ -1,0 +1,13 @@
+{
+  "name": "ufc-business-manager",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Umair Foreign Crockery (UFC) — Complete Offline Wholesale & Retail Business Management Software",
+  "scripts": {
+    "dev:server": "node --watch server/src/index.js",
+    "dev:client": "npm.cmd --prefix client run dev",
+    "build": "npm.cmd --prefix client run build",
+    "start": "node server/src/index.js",
+    "test": "node --test server/tests/*.test.js"
+  }
+}

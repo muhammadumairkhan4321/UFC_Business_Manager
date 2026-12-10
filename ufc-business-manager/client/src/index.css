@@ -1,0 +1,61 @@
+@import "tailwindcss";
+
+@layer base {
+  :root {
+    --ufc-black: #0b0b0d;
+    --ufc-obsidian: #141418;
+    --ufc-gold: #c9a227;
+    --ufc-gold-bright: #d4af37;
+    --ufc-gold-soft: #e8cc6e;
+    --ufc-gold-dark: #7a5c12;
+    --ufc-ivory: #faf7f0;
+    --ufc-cream: #f4ede0;
+    --ufc-white: #ffffff;
+    --ufc-burgundy: #8b2635;
+  }
+
+  body {
+    font-family: 'Segoe UI', system-ui, -apple-system, sans-serif;
+    background-color: #faf7f0;
+    color: #141418;
+  }
+
+  .font-royal {
+    font-family: Georgia, 'Palatino Linotype', 'Book Antiqua', serif;
+  }
+}
+
+/* Subtle luxury gold ornamental card border */
+.ufc-card {
+  background-color: #ffffff;
+  border: 1px solid rgba(201, 162, 39, 0.35);
+  box-shadow: 0 4px 18px rgba(11, 11, 13, 0.05);
+  border-radius: 0.75rem;
+}
+
+.ufc-gold-divider {
+  height: 1px;
+  background: linear-gradient(90deg, transparent, #c9a227, transparent);
+}
+
+/* Custom subtle scrollbar */
+::-webkit-scrollbar {
+  width: 7px;
+  height: 7px;
+}
+::-webkit-scrollbar-track {
+  background: #f4ede0;
+}
+::-webkit-scrollbar-thumb {
+  background: #c9a227;
+  border-radius: 4px;
+}
+
+@media print {
+  .no-print {
+    display: none !important;
+  }
+  body {
+    background: #ffffff !important;
+  }
+}
